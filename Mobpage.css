@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #e6dfdf;
+  color: #111;
+  line-height: 1.7;
+}
+
+section {
+  padding: 4rem 2rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #eee;
+}
+
+.hero {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.85),
+      rgba(255, 255, 255, 0.95)
+    ),
+    url("assets\LogoMakerCa-1766592588731.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 420px;
+  padding: 6rem 2rem;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: #eef3ff;
+  color: #007bff;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+
+.trust {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f9f9f9;
+}
+
+.features {
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.feature,
+.price-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2.2rem 2rem;
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.04),
+    0 4px 10px rgba(0, 0, 0, 0.03);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature:hover,
+.price-card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.08),
+    0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.pricing {
+background: #f8f9fb;
+  text-align: center;
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #f9f9f9;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.price span {
+  display:block;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.pricing h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-sub {
+  color: #666;
+  margin-bottom: 3rem;
+}
+
+.pricing-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.price-card {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.price-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.amount {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.price-card ul {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.price-card li {
+  margin-bottom: 0.7rem;
+  color: #444;
+}
+
+
+.cta {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  text-decoration: none;
+  border-radius: 6px;
+  background: #205302;
+  color: #fff;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.primary {
+  background: #045709;
+}
+
+
+.btn1 {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  text-decoration: none;
+  border-radius: 6px;
+  background: #1f2020;
+  color: #fff;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn1:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.btn2 {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  text-decoration: none;
+  border-radius: 6px;
+  background: #f0b906;
+  color: #fff;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn2:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.btn3 {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  text-decoration: none;
+  border-radius: 6px;
+  background: #023158;
+  color: #fff;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn3:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
